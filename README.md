@@ -9,6 +9,10 @@ I'm a self-taught software developer from South Africa. I've been programming si
 - **[Voxelace](https://github.com/ArchaicDeity/Voxelace)** — Experimental native voxel lighting and serialization engineering in Rust and Java. Includes an MIT-licensed standalone Rust kernel demonstration, architecture documentation, and passing Linux and Windows validation. The complete engine remains a private research prototype.
 - **[Folder Fairy](https://github.com/ArchaicDeity/Folder-Fairy)** — A desktop document-organization project for South African labour-broker workflows, including file classification, PDF conversion and audit reporting. The public repository is a project overview, not a runnable source package.
 
+- **[Business Reporting](https://github.com/ArchaicDeity/Business-Reporting)** — A PHP and SQLite application using fictional business data, with CSV import previews, reporting, reconciliation and Excel exports. Includes screenshots, local setup and regression tests.
+- **[WorkOrder API](https://github.com/ArchaicDeity/WorkOrder-API)** — A Laravel REST API for IT service dispatch, with staff roles, customer and technician records, versioned work-order updates, transactional audit history and an OpenAPI specification.
+- **[Order Quote Modernization](https://github.com/ArchaicDeity/order-quote-modernization)** — A staged PHP refactoring example that preserves the original quotation CLI contract while introducing modular pricing and SQLite persistence, with baseline comparison and regression tests.
+
 ## Technologies
 
-PHP · JavaScript / TypeScript · React · Next.js · Node.js · PostgreSQL · Git · Linux
+PHP · Laravel · JavaScript / TypeScript · React · Next.js · Node.js · PostgreSQL · MySQL · SQLite · Rust · Java · Git · Linux
